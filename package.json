@@ -8,24 +8,21 @@
     "build": "vite build",
     "lint": "run-p lint:*",
     "lint:prettier": "prettier --check .",
-    "lint:eslint": "eslint \"src/**/*.ts\"",
+    "lint:oxlint": "oxlint src",
     "fix": "run-s fix:*",
     "fix:prettier": "prettier -w .",
-    "fix:eslint": "pnpm run lint:eslint --fix"
+    "fix:oxlint": "pnpm run lint:oxlint --fix"
   },
   "keywords": [],
   "author": "",
   "license": "MIT",
   "devDependencies": {
     "@crxjs/vite-plugin": "^3.0.0",
-    "@eslint/js": "^10.0.1",
     "@types/chrome": "^0.3.10",
-    "eslint": "^10.17.0",
-    "eslint-config-prettier": "^10.2.0",
     "npm-run-all2": "^9.1.0",
+    "oxlint": "^1.98.0",
     "prettier": "^3.10.3",
     "typescript": "^6.0.3",
-    "typescript-eslint": "8.76.0",
     "vite": "^8.4.4"
   }
 }
